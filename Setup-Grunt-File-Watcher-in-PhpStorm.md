@@ -12,6 +12,6 @@
 12. Click OK.
 13. Program: node.exe (likely C:\Program FIles\nodejs\node.exe
 14. Arguments:  browse to grunt executable path (likely C:\Users\<username>\AppData\Roaming\npm\node_modules\grunt-cli\bin\grunt
-15. Working Directory: same as 14 only without trailing \grunt
+15. Working Directory: directory that gruntfile.js is located (ex: $ProjectFileDir$\wp-content\themes\themename)
 16. Click OK to create the File Watcher.
 17. Click OK to exit the Preferences dialog.
