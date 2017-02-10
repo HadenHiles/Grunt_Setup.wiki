@@ -14,7 +14,7 @@
 13. Program: node.exe (likely `C:\Program FIles\nodejs\node.exe`
 14. Arguments:  browse to grunt executable path (likely `C:\Users\<username>\AppData\Roaming\npm\node_modules\grunt-cli\bin\grunt`)
 15. Add `concurrent:less` to the end of the Arguments (end of previous step)
-15. Working Directory: directory that `gruntfile.js` is located (`$ProjectFileDir$`)
+15. Working Directory: directory that `gruntfile.js` is located (`$ProjectFileDir$/path/to/gruntfile/`)
 16. Click OK to create the File Watcher
 17. Click OK to exit the Preferences dialog
 
